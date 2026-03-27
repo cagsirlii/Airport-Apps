@@ -1,0 +1,189 @@
+{
+  "havaalanlari": [
+    {
+      "isim": "Ankara Esenboğa Havalimanı",
+      "Latitude": 40.12806,
+      "Longitude": 32.99500
+    },
+    {
+      "isim": "Antalya Havalimanı",
+      "Latitude": 36.90028,
+      "Longitude": 30.79278
+    },
+    {
+      "isim": "Gazipaşa-Alanya Havalimanı",
+      "Latitude": 36.29917,
+      "Longitude": 32.30139
+    },
+    {
+      "isim": "Balıkesir Koca Seyit Havalimanı",
+      "Latitude": 39.55250,
+      "Longitude": 27.01028
+    },
+    {
+      "isim": "Bursa Yenişehir Havalimanı",
+      "Latitude": 40.25583,
+      "Longitude": 29.56194
+    },
+    {
+      "isim": "Çanakkale Havalimanı",
+      "Latitude": 40.13750,
+      "Longitude": 26.43083
+    },
+    {
+      "isim": "Denizli Çardak Havalimanı",
+      "Latitude": 37.78778,
+      "Longitude": 29.70500
+    },
+    {
+      "isim": "Diyarbakır Havalimanı",
+      "Latitude": 37.89389,
+      "Longitude": 40.20083
+    },
+    {
+      "isim": "Elazığ Havalimanı",
+      "Latitude": 38.59750,
+      "Longitude": 39.28139
+    },
+    {
+      "isim": "Erzurum Havalimanı",
+      "Latitude": 39.95583,
+      "Longitude": 41.17056
+    },
+    {
+      "isim": "Eskişehir Hasan Polatkan Havalimanı",
+      "Latitude": 39.81250,
+      "Longitude": 30.52806
+    },
+    {
+      "isim": "Gaziantep Havalimanı",
+      "Latitude": 36.94778,
+      "Longitude": 37.47889
+    },
+    {
+      "isim": "Hatay Havalimanı",
+      "Latitude": 36.37222,
+      "Longitude": 36.29861
+    },
+    {
+      "isim": "Isparta Süleyman Demirel Havalimanı",
+      "Latitude": 37.85583,
+      "Longitude": 30.36694
+    },
+    {
+      "isim": "Kars Harakani Havalimanı",
+      "Latitude": 40.56222,
+      "Longitude": 43.11500
+    },
+    {
+      "isim": "Kayseri Erkilet Havalimanı",
+      "Latitude": 38.77028,
+      "Longitude": 35.49528
+    },
+    {
+      "isim": "Konya Havalimanı",
+      "Latitude": 37.97889,
+      "Longitude": 32.56167
+    },
+    {
+      "isim": "Kütahya Zafer Havalimanı",
+      "Latitude": 39.11139,
+      "Longitude": 30.12972
+    },
+    {
+      "isim": "Malatya Havalimanı",
+      "Latitude": 38.43528,
+      "Longitude": 38.09083
+    },
+    {
+      "isim": "Mardin Havalimanı",
+      "Latitude": 37.23278,
+      "Longitude": 40.64056
+    },
+    {
+      "isim": "Milas-Bodrum Havalimanı",
+      "Latitude": 37.25056,
+      "Longitude": 27.66417
+    },
+    {
+      "isim": "Nevşehir Kapadokya Havalimanı",
+      "Latitude": 38.76889,
+      "Longitude": 34.52639
+    },
+    {
+      "isim": "Ordu-Giresun Havalimanı",
+      "Latitude": 40.96806,
+      "Longitude": 38.07639
+    },
+    {
+      "isim": "Rize-Artvin Havalimanı",
+      "Latitude": 41.16917,
+      "Longitude": 40.82889
+    },
+    {
+      "isim": "Samsun Çarşamba Havalimanı",
+      "Latitude": 41.26556,
+      "Longitude": 36.54861
+    },
+    {
+      "isim": "Sinop Havalimanı",
+      "Latitude": 42.01583,
+      "Longitude": 35.06639
+    },
+    {
+      "isim": "Sivas Nuri Demirağ Havalimanı",
+      "Latitude": 39.76667,
+      "Longitude": 37.01667
+    },
+    {
+      "isim": "Şanlıurfa GAP Havalimanı",
+      "Latitude": 37.45667,
+      "Longitude": 38.90833
+    },
+    {
+      "isim": "Şırnak Şerafettin Elçi Havalimanı",
+      "Latitude": 37.36333,
+      "Longitude": 42.05972
+    },
+    {
+      "isim": "Tekirdağ Çorlu Havalimanı",
+      "Latitude": 41.13833,
+      "Longitude": 27.91917
+    },
+    {
+      "isim": "Tokat Havalimanı",
+      "Latitude": 40.31167,
+      "Longitude": 36.37361
+    },
+    {
+      "isim": "Uşak Havalimanı",
+      "Latitude": 38.67960,
+      "Longitude": 29.48160
+    },
+    {
+      "isim": "Van Ferit Melen Havalimanı",
+      "Latitude": 38.46833,
+      "Longitude": 43.33222
+    },
+    {
+      "isim": "İstanbul Havalimanı",
+      "Latitude": 41.27526,
+      "Longitude": 28.75194
+    },
+    {
+      "isim": "İstanbul Sabiha Gökçen Havalimanı",
+      "Latitude": 40.89833,
+      "Longitude": 29.30917
+    },
+    {
+      "isim": "İzmir Adnan Menderes Havalimanı",
+      "Latitude": 38.29240,
+      "Longitude": 27.15690
+    }
+  ],
+  "notlar": [
+    "Bu liste sivil trafiğe açık havaalanlarını kapsamaya çalışmaktadır, ancak bazı havalimanlarının koordinatları DHMİ’nin veya yerel kaynakların web sayfalarında mevcut olmayabilir.",
+    "Sinop Havalimanı geçici olarak hava trafiğine kapalı olabilir. DHMİ’nin \"Havaalanları Tablosu\" PDF’sine göre toplam sivil havaalanı sayısı ~62’dir. :contentReference[oaicite:0]{index=0}",
+    "Bazı özel, askeri ya da geçici kullanım havalimanları listede olmayabilir."
+  ]
+}
